@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-label="DELF B1 diplomatic crest visual">
+  <defs>
+    <linearGradient id="b1-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="55%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#f0fdfa"/>
+    </linearGradient>
+    <radialGradient id="b1-glow" cx="0.72" cy="0.38" r="0.45">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ecfdf5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="b1-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="240" fill="url(#b1-bg)"/>
+  <rect width="640" height="240" fill="url(#b1-glow)"/>
+
+  <!-- Guilloché Seal Rings -->
+  <g fill="none" stroke="#059669" opacity="0.18">
+    <circle cx="468" cy="96" r="88" stroke-width="1.2" stroke-dasharray="6 4"/>
+    <circle cx="468" cy="96" r="68" stroke-width="1.5"/>
+    <circle cx="468" cy="96" r="48" stroke-width="1" stroke-dasharray="3 3"/>
+  </g>
+
+  <!-- Minimalist Academy Document & Laurel Motif -->
+  <g fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5">
+    <rect x="76" y="58" width="210" height="126" rx="10"/>
+  </g>
+  <rect x="98" y="78" width="74" height="8" rx="4" fill="#059669" opacity="0.85"/>
+  <rect x="98" y="96" width="154" height="6" rx="3" fill="#a7f3d0"/>
+  <rect x="98" y="110" width="132" height="6" rx="3" fill="#a7f3d0"/>
+  <rect x="98" y="124" width="144" height="6" rx="3" fill="#d1fae5"/>
+
+  <!-- Check Seal on Card -->
+  <circle cx="248" cy="148" r="14" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <path d="M242,148 L246,152 L255,143" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Official B1 Crest -->
+  <g transform="translate(468,96)">
+    <circle r="32" fill="#059669" opacity="0.14"/>
+    <circle r="24" fill="#059669"/>
+    <text x="0" y="7" text-anchor="middle" font-family="Outfit, sans-serif" font-size="18" font-weight="800" fill="#ffffff">B1</text>
+  </g>
+
+  <rect x="0" y="155" width="640" height="85" fill="url(#b1-fade)"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" aria-label="French 10 interactive web app and conjugation lab illustration">
+  <defs>
+    <linearGradient id="pf-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffedd5"/>
+      <stop offset="55%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#eff6ff"/>
+    </linearGradient>
+    <linearGradient id="pf-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="260" fill="url(#pf-bg)"/>
+  <circle cx="520" cy="64" r="56" fill="#fdba74" opacity="0.25"/>
+  <circle cx="110" cy="170" r="64" fill="#93c5fd" opacity="0.22"/>
+
+  <!-- Web App Frame -->
+  <rect x="108" y="30" width="424" height="184" rx="16" fill="#ffffff" stroke="#fed7aa" stroke-width="2"/>
+  <rect x="108" y="30" width="424" height="32" rx="16" fill="#fff7ed"/>
+  <rect x="108" y="48" width="424" height="14" fill="#fff7ed"/>
+  <circle cx="132" cy="46" r="4.5" fill="#fb923c"/>
+  <circle cx="147" cy="46" r="4.5" fill="#3b82f6"/>
+  <circle cx="162" cy="46" r="4.5" fill="#10b981"/>
+  <rect x="424" y="37" width="84" height="18" rx="9" fill="#ea580c"/>
+  <text x="466" y="50" text-anchor="middle" font-family="Outfit, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">French 10</text>
+
+  <!-- 4 Verb Group Pills -->
+  <g font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">
+    <rect x="134" y="78" width="82" height="36" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.6"/>
+    <text x="175" y="101" text-anchor="middle" fill="#1d4ed8">-ER</text>
+
+    <rect x="228" y="78" width="82" height="36" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.6"/>
+    <text x="269" y="101" text-anchor="middle" fill="#059669">-IR</text>
+
+    <rect x="322" y="78" width="82" height="36" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.6"/>
+    <text x="363" y="101" text-anchor="middle" fill="#ea580c">-RE</text>
+
+    <rect x="416" y="78" width="90" height="36" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>
+    <text x="461" y="101" text-anchor="middle" fill="#334155">Irrég.</text>
+  </g>
+
+  <!-- Visual Tense Timeline Track -->
+  <rect x="134" y="130" width="372" height="52" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="176" y1="152" x2="464" y2="152" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="186" cy="152" r="7" fill="#059669"/>
+  <circle cx="320" cy="152" r="8" fill="#2563eb"/>
+  <circle cx="454" cy="152" r="7" fill="#ea580c"/>
+  <g font-family="Outfit, sans-serif" font-size="10.5" font-weight="700" fill="#475569">
+    <text x="186" y="173" text-anchor="middle">Passé</text>
+    <text x="320" y="173" text-anchor="middle">Présent</text>
+    <text x="454" y="173" text-anchor="middle">Futur</text>
+  </g>
+
+  <rect x="0" y="172" width="640" height="88" fill="url(#pf-fade)"/>
+</svg>
